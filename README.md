@@ -1,6 +1,6 @@
 # Bubacarr Touray
 
-Full-stack software engineer in Lamin, The Gambia. CTO at [NeoVison](https://neovison.io).
+Full-stack software engineer in Lamin, The Gambia. CTO at USGamNeeds
 
 I build secure, well-tested web systems with Laravel, Vue and React: access control that holds up under test, audit trails that answer "who changed this", and deploys that are boring on purpose.
 
