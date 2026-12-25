@@ -4,11 +4,6 @@ Full-stack software engineer in Lamin, The Gambia. CTO at USGamNeeds
 
 I build secure, well-tested web systems with Laravel, Vue and React: access control that holds up under test, audit trails that answer "who changed this", and deploys that are boring on purpose.
 
-## What I'm working on
-
-**HiveIQ** ([hiveiq.io](https://hiveiq.io)), a hotel operations platform for Teranga Hospitality. 17 modules covering sales, revenue reporting, housekeeping, maintenance, front desk, checklists and an encrypted credential vault. Laravel 12, Vue 3, Inertia, MySQL, MongoDB.
-
-The code is private, so it doesn't show on this page. For scale: I authored 979 of the 1,000 pull requests merged there since December 2025, with 619 automated test files and CI on every change.
 
 ## Things I've built
 
