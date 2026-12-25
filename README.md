@@ -9,7 +9,7 @@ I build secure, well-tested web systems with Laravel, Vue and React: access cont
 
 | Project | What it is | Stack |
 |---|---|---|
-| HiveIQ | Hotel operations platform: multi-tenant, role-based access, OAuth 2 secured MCP server for AI assistants, PDF report ingestion | Laravel, Vue, MongoDB |
+
 | ShopOS | Desktop point-of-sale app with a cloud control plane for sync, licensing and auto-updates. In production with a retail client | Laravel, Vue, TypeScript |
 | School Management System | Enrolment, student records and administration. In use at a primary school | Laravel |
 | Comfort Apartments | Booking platform for a serviced-apartment business in Bakau | Laravel, Inertia, Vue, Filament |
